@@ -1,0 +1,6 @@
+interface:
+  display_name: "巾神言语理解 Skill"
+  short_description: "识别言语题型并给出答案、排除依据与迁移规则"
+  default_prompt: "Use $jinshen-verbal to analyze this civil-service verbal reasoning question."
+policy:
+  allow_implicit_invocation: true

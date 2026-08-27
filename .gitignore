@@ -1,0 +1,6 @@
+*.zip
+*.pdf
+*.mp4
+*.mkv
+*.jsonl
+.env
